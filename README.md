@@ -1,0 +1,2 @@
+# .github
+Spacesuit on GitHub.
